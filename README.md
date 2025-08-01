@@ -23,7 +23,7 @@
 
 
 ## 🌱 Currently Working On
-- My Fall AI Studio project repo for Break Through Tech
+- My Fall AI Studio project repo for Break Through Tech (https://github.com/syderni/ai-studio-sentiment-analysis)
 - Building a personal portfolio site to showcase projects  
 
 ---

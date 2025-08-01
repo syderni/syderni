@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi! I'm Sydni!
 
-<!--
-**syderni/syderni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Rising Data Science Junior at UC Berkeley  
+💡 Passionate about Machine Learning, AI, and Data Analysis  
+📊 Experienced in Python, C++, and statistical modeling  
+🚀 Interested in applying AI to healthcare, business, and industry challenges  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Connect with Me
+- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/syderni/)
+- 📧 Email: sydni6yang@gmail.com
+
+---
+
+## 🛠️ Skills & Tools
+- Programming: Python, C++
+- ML / AI: Scikit-learn, TensorFlow, Keras  
+- Data: Pandas, NumPy, Matplotlib, Seaborn  
+- Workflow: Git, Jupyter, Google Colab  
+
+---
+
+
+## 🌱 Currently Working On
+- My Fall AI Studio project repo for Break Through Tech
+- Building a personal portfolio site to showcase projects  
+
+---
+

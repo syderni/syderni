@@ -8,7 +8,7 @@
 ---
 
 ## 📌 Connect with Me
-- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/syderni/)
+- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/sydniyang/)
 - 📧 Email: sydni6yang@gmail.com
 
 ---

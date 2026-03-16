@@ -14,7 +14,7 @@
 ---
 
 ## 🛠️ Skills & Tools
-- Programming: Python, C++
+- Programming: Python, C++, SQL
 - ML / AI: Scikit-learn, TensorFlow, Keras  
 - Data: Pandas, NumPy, Matplotlib, Seaborn  
 - Workflow: Git, Jupyter, Google Colab  
